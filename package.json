@@ -1,6 +1,6 @@
 {
     "name": "@snowui-design-system/resource-svelte",
-    "version": "1.0.33",
+    "version": "1.0.34",
     "description": "A lightweight Svelte component package that automatically generates icon, avatar, background, and other components from processed assets in @snowui-design-system/resource-base.",
     "license": "SEE LICENSE IN PACKAGE_LICENSE.md",
     "homepage": "https://snowui.dev",
@@ -31,7 +31,7 @@
         "prepublishOnly": "pnpm build && pnpm license:check"
     },
     "dependencies": {
-        "@snowui-design-system/resource-base": "^1.0.31"
+        "@snowui-design-system/resource-base": "^1.0.32"
     },
     "peerDependencies": {
         "svelte": "^4.0.0 || ^5.0.0"
