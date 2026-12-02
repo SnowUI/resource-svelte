@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@snowui-design-system/resource-base':
-        specifier: ^1.0.32
-        version: 1.0.32
+        specifier: ^1.0.33
+        version: 1.0.33
     devDependencies:
       '@types/node':
         specifier: ^20.0.0
@@ -468,8 +468,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@snowui-design-system/resource-base@1.0.32':
-    resolution: {integrity: sha512-lOsgfRbkd4EFYalfitLp8gyBP4MO1q8eiBgjV/w+Vtlmct2dU1lXUrTxjpD3MTB+bKhGZtVNhNhX2zirxJOBQQ==}
+  '@snowui-design-system/resource-base@1.0.33':
+    resolution: {integrity: sha512-iA8n0/yxe0fw3U63u8dLByu3aqfYwr4sCJVW4dDaXbguP3yulXYdpesOEoDV0AP0bczUfhEhWJmcURRaWQNttw==}
 
   '@sveltejs/acorn-typescript@1.0.7':
     resolution: {integrity: sha512-znp1A/Y1Jj4l/Zy7PX5DZKBE0ZNY+5QBngiE21NJkfSTyzzC5iKNWOtwFXKtIrn7MXEFBck4jD95iBNkGjK92Q==}
@@ -978,7 +978,7 @@ snapshots:
   '@rollup/rollup-win32-x64-msvc@4.53.3':
     optional: true
 
-  '@snowui-design-system/resource-base@1.0.32': {}
+  '@snowui-design-system/resource-base@1.0.33': {}
 
   '@sveltejs/acorn-typescript@1.0.7(acorn@8.15.0)':
     dependencies:
