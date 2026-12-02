@@ -4,8 +4,8 @@
   "baseManifest": "@snowui-design-system/resource-base/RESOURCE_LICENSE_MANIFEST.json",
   "ownerConfirmation": {
     "record": "OWNER_RESOURCE_LICENSE_CONFIRMATION.md",
-    "approvedSourceSetSha256": "d39b526684ad454a79317573eab0db4b56bb5e1e901c694bf990cc37f94e12a6",
-    "currentSourceSetSha256": "d39b526684ad454a79317573eab0db4b56bb5e1e901c694bf990cc37f94e12a6"
+    "approvedSourceSetSha256": "87ea20480151e60203a9f667144bfcc37508b11c6cce7b631600c2cf1fbd6f14",
+    "currentSourceSetSha256": "87ea20480151e60203a9f667144bfcc37508b11c6cce7b631600c2cf1fbd6f14"
   },
   "summary": {
     "generatedComponents": 1520,
